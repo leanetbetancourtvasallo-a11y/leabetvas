@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="icon" type="image/x-icon" href="icon3.png">
+    <title>Catálogo de servicios · Lea BetVas</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #e6f0fa 0%, #dce8f2 100%);
+            color: #1e2a3e;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .catalogo-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .catalogo-header h1 {
+            font-size: 2rem;
+            color: #1e3a5f;
+            margin-bottom: 0.5rem;
+        }
+        .catalogo-header p {
+            color: #2c5a7a;
+            font-size: 0.9rem;
+        }
+        .volver {
+            display: inline-block;
+            margin-top: 1rem;
+            background: rgba(255,255,255,0.6);
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            text-decoration: none;
+            color: #1e3a5f;
+            font-size: 0.8rem;
+            transition: all 0.2s;
+        }
+        .volver:hover {
+            background: white;
+        }
+
+        .servicio-card {
+            background: white;
+            border-radius: 28px;
+            padding: 1.2rem;
+            margin-bottom: 1rem;
+            border: 1px solid #cbdde9;
+            transition: all 0.2s ease;
+        }
+        .servicio-card:hover {
+            transform: translateX(5px);
+            border-color: #9bb7cc;
+        }
+        .servicio-titulo {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1e3a5f;
+            margin-bottom: 0.5rem;
+        }
+        .servicio-descripcion {
+            font-size: 0.85rem;
+            color: #4a6f8f;
+            margin-bottom: 0.8rem;
+        }
+        .viñetas {
+            margin: 0.5rem 0;
+            padding-left: 1.2rem;
+        }
+        .viñetas li {
+            font-size: 0.75rem;
+            color: #2c5a7a;
+            margin-bottom: 0.3rem;
+        }
+        .btn-consultar {
+            display: inline-block;
+            margin-top: 0.8rem;
+            background: #eef2f5;
+            border: none;
+            border-radius: 40px;
+            padding: 0.3rem 1rem;
+            font-size: 0.75rem;
+            font-weight: 500;
+            color: #1e3a5f;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-decoration: none;
+        }
+        .btn-consultar:hover {
+            background: #d9e6f5;
+        }
+
+        .nota {
+            text-align: center;
+            font-size: 0.7rem;
+            color: #5a7e9e;
+            margin-top: 2rem;
+            background: rgba(255,255,255,0.4);
+            padding: 0.8rem;
+            border-radius: 20px;
+        }
+        .footer-note {
+            margin-top: 2rem;
+            text-align: center;
+            font-size: 0.7rem;
+            color: #3a6b8c;
+            border-top: 1px solid rgba(100, 130, 150, 0.2);
+            padding-top: 1.5rem;
+            letter-spacing: 0.3px;
+            font-weight: 400;
+        }
+
+        @media (max-width: 600px) {
+            .catalogo-header h1 {
+                font-size: 1.6rem;
+            }
+            .servicio-titulo {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="catalogo-header">
+        <h1>📋 Catálogo de servicios</h1>
+        <p>Diseño y Desarrollo Web · Página Básica de Presentación</p>
+        <a href="index.html" class="volver">← Volver al inicio</a>
+    </div>
+
+    <!-- Servicio 1: Solo la página -->
+    <div class="servicio-card">
+        <div class="servicio-titulo">📁 Solo la página web</div>
+        <div class="servicio-descripcion">Recibes los archivos (HTML, CSS, fotos). Tú los publicas donde quieras.</div>
+        <ul class="viñetas">
+            <li>✔ Ideal si tienes quien gestione la publicación</li>
+            <li>✔ Código limpio y organizado</li>
+            <li>✔ Incluye 1 ronda de ajustes menores</li>
+        </ul>
+        <button class="btn-consultar" data-mensaje="Hola, me interesa el servicio 'Solo la página web'. ¿Podemos conversar?">Consultar →</button>
+    </div>
+
+    <!-- Servicio 2: Página + publicación -->
+    <div class="servicio-card">
+        <div class="servicio-titulo">🌐 Página web + publicación</div>
+        <div class="servicio-descripcion">Yo publico la página en internet y te doy el enlace para que lo compartas.</div>
+        <ul class="viñetas">
+            <li>✔ Enlace gratis (formato: tusuario.github.io/tupagina)</li>
+            <li>✔ Página adaptada a móvil</li>
+            <li>✔ Incluye 1 ronda de ajustes</li>
+        </ul>
+        <button class="btn-consultar" data-mensaje="Hola, me interesa el servicio 'Página web + publicación'. ¿Podemos conversar?">Consultar →</button>
+    </div>
+
+    <!-- Servicio 3: Mantenimiento -->
+    <div class="servicio-card">
+        <div class="servicio-titulo">🔄 Mantenimiento</div>
+        <div class="servicio-descripcion">Actualizo textos, fotos, etc (solo si la página fue hecha por mí).</div>
+        <ul class="viñetas">
+            <li>✔ Por proyecto puntual o mensual</li>
+            <li>✔ Respuesta rápida</li>
+            <li>✔ Ideal para negocios que actualizan su oferta seguido</li>
+        </ul>
+        <button class="btn-consultar" data-mensaje="Hola, me interesa el servicio de mantenimiento. ¿Podemos conversar?">Consultar →</button>
+    </div>
+
+    <!-- Servicio 4: Linktree personalizado (corregido, sin mentiras) -->
+    <div class="servicio-card">
+        <div class="servicio-titulo">🎯 Linktree personalizado</div>
+        <div class="servicio-descripcion">Página de botones para Instagram, WhatsApp, correo, etc. Ideal para redes sociales.</div>
+        <ul class="viñetas">
+            <li>✔ Diseño a tu estilo</li>
+            <li>✔ Se actualiza cuando lo necesites (tú me pides los cambios)</li>
+            <li>✔ Enlace gratis (formato: tusuario.github.io/tulinktree)</li>
+        </ul>
+        <button class="btn-consultar" data-mensaje="Hola, me interesa el Linktree personalizado. ¿Podemos conversar?">Consultar →</button>
+    </div>
+
+    <div class="nota">
+        💡 Los precios se conversan según el alcance del proyecto. Cada página es única y se ajusta a lo que necesitas.
+    </div>
+    <div class="footer-note">
+        &copy;Diseño y Código por Lea BetVas · 2026
+    </div>
+</div>
+
+<script>
+    const numeroWhatsApp = "5359395238"; // Cambia por tu número real
+    const botones = document.querySelectorAll('.btn-consultar');
+    botones.forEach(boton => {
+        boton.addEventListener('click', () => {
+            const mensaje = boton.getAttribute('data-mensaje');
+            const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+            window.open(url, '_blank');
+        });
+    });
+</script>
+</body>
+</html>
